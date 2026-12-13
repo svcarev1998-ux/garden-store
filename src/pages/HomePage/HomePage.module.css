@@ -1,0 +1,187 @@
+
+.hero {
+  position: relative;
+  min-height: 500px;
+  background: linear-gradient(110deg, #e7efdf 0%, #f2f6ed 65%, #dce9d3 100%);
+  display: flex;
+  align-items: center;
+  padding: 70px 10%;
+  overflow: hidden;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+}
+
+.subtitle {
+  display: inline-block;
+  color: #64834e;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.12;
+  margin-bottom: 22px;
+  color: #263b2b;
+  font-weight: 700;
+}
+
+.description {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  color: #465b46;
+}
+
+.catalogButton {
+  display: inline-block;
+  background: #426b3e;
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 4px 12px rgba(49, 85, 50, 0.15);
+}
+
+.catalogButton:hover {
+  background: #315532;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 16px rgba(49, 85, 50, 0.2);
+}
+
+/* Категории */
+
+.categories {
+  padding: 70px 10%;
+  background: #f7f9f4;
+}
+
+.categories h2 {
+  font-size: 34px;
+  margin-bottom: 35px;
+  color: #263b2b;
+  font-weight: 700;
+}
+
+.categoryList {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.categoryCard {
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 14px;
+  text-align: center;
+  color: #263b2b;
+  box-shadow: 0 3px 12px rgba(38, 59, 43, 0.08);
+  transition: 0.25s;
+}
+
+.categoryCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(38, 59, 43, 0.15);
+}
+
+.categoryCard img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.categoryCard:hover img {
+  transform: scale(1.03);
+}
+
+.categoryCard h3 {
+  font-size: 17px;
+  font-weight: 600;
+  padding: 18px 10px;
+  margin: 0;
+}
+
+/* Планшеты */
+
+@media (max-width: 1000px) {
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .categoryList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Телефоны */
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 420px;
+    padding: 55px 7%;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .categories {
+    padding: 50px 7%;
+  }
+
+  .categories h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero {
+    min-height: 380px;
+    padding: 45px 6%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .catalogButton {
+    padding: 14px 23px;
+    font-size: 14px;
+  }
+
+  .categoryList {
+    gap: 14px;
+  }
+
+  .categoryCard img {
+    height: 140px;
+  }
+
+  .categoryCard h3 {
+    font-size: 14px;
+    padding: 13px 7px;
+  }
+}

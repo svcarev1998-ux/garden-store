@@ -1,0 +1,163 @@
+
+.cart {
+  min-height: 480px;
+  padding: 65px 10%;
+  background: #f7f9f4;
+}
+
+.cart h1 {
+  font-size: 38px;
+  color: #263b2b;
+  margin-bottom: 35px;
+  font-weight: 700;
+}
+
+.cart > p {
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  color: #64834e;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Карточка товара */
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 22px;
+  margin-bottom: 16px;
+  background: #ffffff;
+  border: 1px solid #e8eee4;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(38, 59, 43, 0.06);
+  transition: 0.2s;
+}
+
+.cartItem:hover {
+  box-shadow: 0 6px 16px rgba(38, 59, 43, 0.1);
+}
+
+.cartItem h3 {
+  flex: 1;
+  min-width: 150px;
+  color: #263b2b;
+  font-size: 17px;
+}
+
+.cartItem p {
+  color: #315d36;
+  font-weight: bold;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.cartItem del {
+  margin-left: 8px;
+  color: #999999;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+/* Кнопки количества и удаления */
+
+.cartItem button,
+.clearButton {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 7px;
+  background: #426b3e;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cartItem button:hover,
+.clearButton:hover {
+  background: #315532;
+  transform: translateY(-1px);
+}
+
+.cartItem button:disabled {
+  background: #b7c5b0;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cartItem span {
+  min-width: 25px;
+  color: #263b2b;
+  font-size: 17px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Итоговая сумма */
+
+.cart h2 {
+  margin: 30px 0 25px;
+  color: #263b2b;
+  font-size: 27px;
+}
+
+.clearButton {
+  padding: 13px 22px;
+  background: #78916c;
+}
+
+.clearButton:hover {
+  background: #5b7550;
+}
+
+/* Адаптация */
+
+@media (max-width: 900px) {
+  .cart {
+    padding: 50px 6%;
+  }
+}
+
+@media (max-width: 700px) {
+  .cart {
+    padding: 40px 5%;
+  }
+
+  .cart h1 {
+    font-size: 32px;
+  }
+
+  .cartItem {
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 17px;
+  }
+
+  .cartItem h3 {
+    flex-basis: 100%;
+  }
+
+  .cartItem p {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .cart {
+    padding: 30px 4%;
+  }
+
+  .cartItem button {
+    padding: 9px 13px;
+    font-size: 14px;
+  }
+
+  .cart h2 {
+    font-size: 23px;
+  }
+}

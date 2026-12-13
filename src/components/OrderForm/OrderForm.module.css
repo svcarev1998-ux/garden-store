@@ -1,0 +1,109 @@
+
+.orderForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 480px;
+  margin: 45px auto;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e8eee4;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(38, 59, 43, 0.09);
+}
+
+.orderForm h2 {
+  margin: 0 0 18px;
+  color: #263b2b;
+  font-size: 26px;
+  text-align: center;
+}
+
+/* Подписи */
+
+.orderForm label {
+  margin-top: 5px;
+  color: #315d36;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Поля ввода */
+
+.orderForm input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5dfd1;
+  border-radius: 8px;
+  background: #fbfcfa;
+  color: #263b2b;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.orderForm input::placeholder {
+  color: #a0aa9a;
+}
+
+.orderForm input:focus {
+  border-color: #426b3e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(66, 107, 62, 0.12);
+}
+
+/* Ошибки */
+
+.error {
+  margin: 0;
+  color: #d33b3b;
+  font-size: 13px;
+}
+
+/* Кнопка */
+
+.orderForm button {
+  margin-top: 16px;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #426b3e;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+  box-shadow: 0 3px 10px rgba(49, 85, 50, 0.12);
+}
+
+.orderForm button:hover {
+  background: #315532;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(49, 85, 50, 0.18);
+}
+
+.orderForm button:active {
+  transform: translateY(0);
+}
+
+/* Телефоны */
+
+@media (max-width: 500px) {
+  .orderForm {
+    margin: 30px auto;
+    padding: 23px 18px;
+  }
+
+  .orderForm h2 {
+    font-size: 23px;
+  }
+
+  .orderForm input {
+    padding: 12px;
+  }
+
+  .orderForm button {
+    font-size: 15px;
+  }
+}
