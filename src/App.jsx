@@ -21,7 +21,7 @@ function App() {
   );
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/garden-store">
       <div className="app">
         <header className="header">
           <div className="logo">
